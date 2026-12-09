@@ -1,4 +1,4 @@
-# 🌸 Luminazell
+# Luminazell
 
 ![Luminazell Sakura Banner](./assets/luminazell-sakura-banner.png)
 
